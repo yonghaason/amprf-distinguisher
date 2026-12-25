@@ -2,8 +2,7 @@
 
 Code and records for the experiments reported in the paper: Figure 1 and
 Table 2 (Section 4.1), the implementation-deployed variant (Section 4.2), the
-exact output-distribution comparison (Table 3), and the exhaustive consistency
-experiment of the supplementary material.
+exact output-distribution comparison (Table 3).
 
 ## Requirements
 
@@ -76,12 +75,3 @@ python3 src/deployed_rank_correlation.py --workers 40 \
 ```
 
 See `deployed-instance/README.md` for the matrix files.
-
-### Supplementary: exhaustive consistency experiment
-
-```sh
-python3 src/exp_transcript_consistency.py --spec 2:100,3:50,4:20,5:8 \
-    --out results/transcript_consistency.csv
-python3 src/exp_transcript_consistency.py --spec 6:12 \
-    --out results/transcript_consistency_lam6.csv
-```

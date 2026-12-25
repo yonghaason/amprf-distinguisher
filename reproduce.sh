@@ -56,9 +56,6 @@ case "$PRESET" in
     log "Table 2: one end-to-end instance (lambda 30, seed 8, c = 1) and the tables from the packaged records"
     run_large_instance 30 8 1
     tables_from_raw "$ROOT/results/large-parameter/raw"
-    log "Supplementary (reduced): transcript consistency at lambda 2, 3"
-    python3 "$SRC/exp_transcript_consistency.py" --spec 2:5,3:2 --workers "$WORKERS" \
-      --out "$OUT/results/transcript_consistency.csv" >"$OUT/logs/transcript.log" 2>&1
     log "Section 4.2: ISD on the deployed B (seed 22 reaches weight 29 at iteration 12,373)"
     isd_search 20000 22
     log "Section 4.2 (reduced): rank condition and correlation on A_ap"
@@ -75,11 +72,6 @@ case "$PRESET" in
     python3 "$SRC/exp_output_marginal.py" --out "$OUT/results/output_marginal_exact.csv" >"$OUT/logs/output_marginal.log" 2>&1
     log "Table 2 from the packaged per-instance records"
     tables_from_raw "$ROOT/results/large-parameter/raw"
-    log "Supplementary: transcript consistency at lambda 2 to 6"
-    python3 "$SRC/exp_transcript_consistency.py" --spec 2:100,3:50,4:20,5:8 --workers "$WORKERS" \
-      --out "$OUT/results/transcript_consistency.csv" >"$OUT/logs/transcript.log" 2>&1
-    python3 "$SRC/exp_transcript_consistency.py" --spec 6:12 --workers "$WORKERS" \
-      --out "$OUT/results/transcript_consistency_lam6.csv" >"$OUT/logs/transcript_lam6.log" 2>&1
     log "Section 4.2: three independent ISD searches on the deployed B"
     for seed in 11 22 33; do isd_search 15000000 "$seed"; done
     log "Section 4.2: rank condition and correlation on A_ap (40 keys, 3e7 samples per key, d = 1..6)"
