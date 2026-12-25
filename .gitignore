@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# Reproduction output (written by reproduce.sh and the scripts)
+runs/
+figs/
+*.manifest.json
+*.tmp
+
+# Compiled binaries
+deployed-instance/isd
+deployed-instance/dumpA
+deployed-instance/dumpB

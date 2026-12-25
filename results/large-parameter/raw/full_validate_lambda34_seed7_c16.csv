@@ -1,0 +1,2 @@
+lambda,mode,trials,n,m,t,d,eps_pred,threshold,M_th,log2_M_th,preprocess_iters,preprocess_time_sec,real_mean,real_std,rand_mean,rand_std,real_accept_rate,rand_reject_rate,total_accuracy,real_time_sec,rand_time_sec,total_time_sec,p,seed,multiplier
+34,heuristic,1,86,68,34,7,4.572474e-04,2.286237e-04,76527504,26.189,400,1.6,4.885302e-04,0.000000e+00,-1.165594e-05,0.000000e+00,1.0000,1.0000,1.0000,183.0,3.5,186.5,4,7,16

@@ -1,0 +1,1 @@
+best_weight 29 found_at_iter 12373 iters 15000000
